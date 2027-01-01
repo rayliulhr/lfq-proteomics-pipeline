@@ -1,6 +1,6 @@
 # lfqpipe
 
-**[Try the interactive demo on Hugging Face](https://huggingface.co/spaces/rayliulhr/omics-counts?project=lfq-proteomics-pipeline).** Change the denominator to see what three different percentages tell you about the same protein calls.
+**[Try the interactive demo on Hugging Face](https://huggingface.co/spaces/rayliulhr/omics-counts?project=lfq-proteomics-pipeline).** Change the denominator to see what three different percentages tell you about the same protein calls. [Project entry on my website](https://hongruiliu.org/code.html#project-lfq-proteomics-pipeline)
 
 Label-free quantitative proteomics in Python: MaxQuant `proteinGroups.txt` in, filtered and normalized protein intensities and a differential abundance table with FDR out, plus volcano and QC figures.
 
